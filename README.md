@@ -1,2 +1,2 @@
-# Audio-Amplifier
-In this project, I have created a 40 Watt 4 Ohm Audio Amplifier using a LM3886 IC Chip. The chip is powered by a 120VA 2x18V Toroidal Transformer.
+# Class-AB LM3886T Audio-Amplifier with full-Range speaker
+This is the repository for the design of a 40 Watt (4 Ohm) Class-AB audio amplifier using an LM3886T IC. The amplifier is powered by a separate power supply, delivering split rail ±24.5V DC from a 120VA 2x18V toroidal transformer. The construction is a two-compartment wooden box, containing an airtight speaker compartment, with a full range, 40W RMS (4 Ohm) speaker driver, and a separate ventilated electronics compartment to manage thermals and optimize acoustics.
